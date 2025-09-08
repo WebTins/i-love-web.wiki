@@ -3,7 +3,7 @@
 Vandaag heb ik een breakdown schets gemaakt van de HvA website met mijn groepje. En ik heb ook een breakdown schets gemaakt van mijn ontwerp.
 Verder ben ik verder gegaan met het maken van mijn visite kaartje en ook veel vragen gesteld die ik nodig had waarmee ik gisteren tegenaan ben gelopen.
 
-3 studievragen:
+**3 studievragen:**
 
 1. Wat is het nut van een breakdown schets?
 1a. Een goed overzicht en inzicht kunnen hebben met wat er moet gebeuren zodra je aan de slag gaat.
@@ -15,8 +15,26 @@ Verder ben ik verder gegaan met het maken van mijn visite kaartje en ook veel vr
 3a. Door meer te gaan testen met DevTools en bronnen bestuderen.
 
 
-Bronnen van vandaag, gister en eergister:
+**Bronnen van vandaag, gister en eergister:**
 
 1. https://developer.mozilla.org/en-US/docs/Web/CSS, Bij deze bron kom je te weten over wat CSS precies inhoud en wat het doet.
 2. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics, In deze bron leer je de eerste kleine stappen om met CSS te gaan werken.
-3. 
+
+08-09-2025
+Vandaag heb ik kennis gemaakt met mijn team en samen met mijn team hebben we inspiratie gehaald van andere studenten die al een squad page hebben gemaakt. Verder zijn we rond 4 locaties gelopen om foto's te maken van plekken waar je kan eten, werken en activiteiten kan houden. Aan het einde zijn we gaan werken aan onze breakdown schets en hebben we afspraken gemaakt.
+
+
+**Wat heb ik vandaag geleerd?**
+1. Vandaag heb ik geleerd om samen te werken met mijn team
+2. Ik heb verschillende locaties leren kennen
+3. Ik heb geleerd om samen met mijn team regels te gaan maken
+
+
+**Wat vindt ik interessant?**
+1. Ik vindt het interessant om in een nieuwe team te gaan werken
+2. Ik vindt het interessant om met iets nieuws te gaan beginnen waar ik nog niet aan heb gewerkt
+
+**Vraag?**
+Ik vraag me nog af hoe je een goede breakdowns schets maakt, want ik heb daar nog moeite mee.
+
+
