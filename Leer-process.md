@@ -38,3 +38,9 @@ Vandaag heb ik kennis gemaakt met mijn team en samen met mijn team hebben we ins
 Ik vraag me nog af hoe je een goede breakdowns schets maakt, want ik heb daar nog moeite mee.
 
 
+10-9-2025
+
+**Wat heb ik vandaag geleerd?**
+1. Vandaag heb ik geleerd over de viewport en pixels.
+2. Ik heb geleerd over media queries over de layout van websites die zich aanpassen bij verschillende formaten.
+3. Vandaag heb ik ook geleerd om in main te gaan werken en niet met branches omdat het pas later mee wordt gewerkt.
