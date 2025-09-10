@@ -1,4 +1,4 @@
-03-09-2025
+## 03-09-2025
 
 Vandaag heb ik een breakdown schets gemaakt van de HvA website met mijn groepje. En ik heb ook een breakdown schets gemaakt van mijn ontwerp.
 Verder ben ik verder gegaan met het maken van mijn visite kaartje en ook veel vragen gesteld die ik nodig had waarmee ik gisteren tegenaan ben gelopen.
@@ -20,7 +20,7 @@ Verder ben ik verder gegaan met het maken van mijn visite kaartje en ook veel vr
 1. https://developer.mozilla.org/en-US/docs/Web/CSS, Bij deze bron kom je te weten over wat CSS precies inhoud en wat het doet.
 2. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics, In deze bron leer je de eerste kleine stappen om met CSS te gaan werken.
 
-08-09-2025
+## 08-09-2025
 Vandaag heb ik kennis gemaakt met mijn team en samen met mijn team hebben we inspiratie gehaald van andere studenten die al een squad page hebben gemaakt. Verder zijn we rond 4 locaties gelopen om foto's te maken van plekken waar je kan eten, werken en activiteiten kan houden. Aan het einde zijn we gaan werken aan onze breakdown schets en hebben we afspraken gemaakt.
 
 
@@ -38,7 +38,7 @@ Vandaag heb ik kennis gemaakt met mijn team en samen met mijn team hebben we ins
 Ik vraag me nog af hoe je een goede breakdowns schets maakt, want ik heb daar nog moeite mee.
 
 
-10-9-2025
+## 10-9-2025
 
 **Wat heb ik vandaag geleerd?**
 1. Vandaag heb ik geleerd over de viewport en pixels.
