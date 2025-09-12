@@ -47,8 +47,10 @@ Ik vraag me nog af hoe je een goede breakdowns schets maakt, want ik heb daar no
 
 ## 12-9-2025
 
+https://github.com/issues/created?issue=Hexterty46%7Cyour-tribe-squad-page%7C3
 Vandaag heb ik feedback gegeven aan een team voor hun squadpage. Ik heb complimenten en advies gegeven voor de squadpage waar ik soms wat fouten zag maar ook hele leuke ideeën.
 
+https://github.com/ThomasSeisveld/your-tribe-squad-page/issues/7
 In het weekend wil ik de feedback verwerken die ik heb ontvangen bijvoorbeeld met de HTML elementen die ik beter kan benoemen, door met articles en figures te gebruiken.
 
 Ik wil deze bronnen gaan lezen om mijn HTML elementen beter te kunnen gebruiken:
