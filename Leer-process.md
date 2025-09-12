@@ -44,3 +44,15 @@ Ik vraag me nog af hoe je een goede breakdowns schets maakt, want ik heb daar no
 1. Vandaag heb ik geleerd over de viewport en pixels.
 2. Ik heb geleerd over media queries over de layout van websites die zich aanpassen bij verschillende formaten.
 3. Vandaag heb ik ook geleerd om in main te gaan werken en niet met branches omdat het pas later mee wordt gewerkt.
+
+## 12-9-2025
+
+Vandaag heb ik feedback gegeven aan een team voor hun squadpage. Ik heb complimenten en advies gegeven voor de squadpage waar ik soms wat fouten zag maar ook hele leuke ideeën.
+
+In het weekend wil ik de feedback verwerken die ik heb ontvangen bijvoorbeeld met de HTML elementen die ik beter kan benoemen, door met articles en figures te gebruiken.
+
+Ik wil deze bronnen gaan lezen om mijn HTML elementen beter te kunnen gebruiken:
+
+1. https://css-tricks.com/how-to-section-your-html/
+2. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Media_queries
+3. https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Viewport_meta_element
