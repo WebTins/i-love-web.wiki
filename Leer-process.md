@@ -58,3 +58,23 @@ Ik wil deze bronnen gaan lezen om mijn HTML elementen beter te kunnen gebruiken:
 1. https://css-tricks.com/how-to-section-your-html/
 2. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Media_queries
 3. https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Viewport_meta_element
+
+## 15-9-2025
+- Op welke manieren kan je visuele hiërarchie aanbrengen aan je ontwerp? Leg ze uit en voeg een bron toe.
+Je kunt grootte, kleur/contrast en witruimte toepassen aan je ontwerp. 
+
+Bij grootte is het belangrijk dat de tekst en plaatsjes de juiste grootte hebben om de website aansprakelijk te maken
+Bij kleur/contrast is het belangrijk dat de website mooi en duidelijk is zonder dat je teveel kleuren hebt.
+Witruimte is belangrijk zodat niet alles te dicht bij elkaar zit en dat je een mooi overzicht hebt
+
+https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/
+
+- Welke niveaus van visuele hiërarchie heb je geleerd?
+Ik heb geleerd over grootte, kleur, contrast en witruimte.
+
+
+- Wie is Joshua Porter eigenlijk? En wat bedoelt hij met zijn quote over visual hierachy?
+
+Joshua Porter is een product designer and writer.
+
+
