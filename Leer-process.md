@@ -77,4 +77,14 @@ Ik heb geleerd over grootte, kleur, contrast en witruimte.
 
 Joshua Porter is een product designer and writer.
 
+## 17-9-2025
 
+- Wat heb je vandaag gedaan?
+
+Vandaag heb ik een wrap up gedaan met mijn teamgenoten waar we samen onze read me document gingen invullen. En samen hebben we gemerged en gewerkt aan onze squadpage die we bijna af hebben.
+
+- Wat heb je geleerd?
+
+Vandaag heb ik geleerd dat je in de wrap up, je ReadMe document moet gaan bewerken en moet invullen wat onze squadpage inhoudt.
+Zelf heb ik ook geleerd om te mergen en conflicten gaan aanpassen en te accepteren.
+En ik heb wat CSS elementen geleerd die ik kan toepassen op mijn code.
