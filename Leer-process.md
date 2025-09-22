@@ -88,3 +88,16 @@ Vandaag heb ik een wrap up gedaan met mijn teamgenoten waar we samen onze read m
 Vandaag heb ik geleerd dat je in de wrap up, je ReadMe document moet gaan bewerken en moet invullen wat onze squadpage inhoudt.
 Zelf heb ik ook geleerd om te mergen en conflicten gaan aanpassen en te accepteren.
 En ik heb wat CSS elementen geleerd die ik kan toepassen op mijn code.
+
+## 22-9-2025
+
+- Wat heb je vandaag geleerd?
+
+Vandaag heb ik geleerd hoe het is om met een opdrachtgever te gaan werken.
+Ook heb ik geleerd over een bedrijf waar ik een opdracht voor moet doen.
+Ik heb geleerd om een briefing te maken
+
+- Wat wil ik in deze sprint leren?
+
+In deze sprint wil ik leren hoe je filters kan implementeren
+In deze sprint wil ik leren hoe je een opdrachtgever tevreden kan maken
