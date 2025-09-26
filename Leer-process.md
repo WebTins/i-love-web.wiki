@@ -101,3 +101,22 @@ Ik heb geleerd om een briefing te maken
 
 In deze sprint wil ik leren hoe je filters kan implementeren
 In deze sprint wil ik leren hoe je een opdrachtgever tevreden kan maken
+
+## 26-9-2025
+
+- Wat heb je geleerd van de code van iemand anders? Benoem drie geleerde lessen die je meeneemt in je eigen project
+
+-----
+
+- Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?
+
+Ik vond de feedback erg nuttig en fijn die ik heb ontvangen omdat het mij veel heeft geholpen om comments te zetten en mijn code goed na te kijken.
+Maandag ga ik verder met mijn code controleren met de validator en mijn HTML op de juiste volgorde te houden.
+
+- Je hebt zelf ook feedback gegeven. Had de ander hier wat aan? Wat zou je de volgende keer anders kunnen doen?
+
+Ik heb zelf nog niks meegekregen vanuit mijn feedback maar ik denk dat de ander er wel wat aan heeft. De volgende keer zou ik naast de persoon zitten en de feedback samen bespreken
+
+- Vraag aan je mentor waar je je de komende periode in kan verdiepen
+
+De volgende keer kan ik mijn code gaan checken met de validator en meer gestructureerd coderen.
