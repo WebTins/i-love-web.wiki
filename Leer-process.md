@@ -120,3 +120,16 @@ Ik heb zelf nog niks meegekregen vanuit mijn feedback maar ik denk dat de ander 
 - Vraag aan je mentor waar je je de komende periode in kan verdiepen
 
 De volgende keer kan ik mijn code gaan checken met de validator en meer gestructureerd coderen.
+
+## 29-9-2025
+
+- Wat is het verschil tussen Flexbox Layout en Grid Layout? Wanneer zou je welke gebruiken?
+Het verschil is dat Flexbox meestal items naast elkaar zet voor een kolom of een rij. En bij grid kan je de structuur bepalen met templates voor beide kolommen en rijen.
+
+- Wat is de default Layout Mode van elke element?
+Flow
+
+- Schrijf op welke Layout Mode je per onderdeel nodig hebt voor het ontwerp van de opdrachtgever.
+
+Positioned, Flow, Flex, en grid
+
