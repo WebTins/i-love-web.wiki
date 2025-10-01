@@ -135,3 +135,12 @@ Positioned, Flow, Flex, en grid
 
 ## 1-10-2025
 
+- 3 eigenschappen van leesbare tekst
+
+Tekst grootte 16 px
+Lengte regels 10-12
+Line-height 1.4
+
+- Schrijf op welke stappen je moet nemen om Mobile First te (gaan) werken en hoe je dit aan je code kunt zien.
+
+Om in mobile first te gaan werken moet je eerst in devtools je website klein maken (grootte van een mobiel) en daar aanpassingen maken die je kan toepassen aan je code en je media queries
