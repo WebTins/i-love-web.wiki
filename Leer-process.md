@@ -144,3 +144,17 @@ Line-height 1.4
 - Schrijf op welke stappen je moet nemen om Mobile First te (gaan) werken en hoe je dit aan je code kunt zien.
 
 Om in mobile first te gaan werken moet je eerst in devtools je website klein maken (grootte van een mobiel) en daar aanpassingen maken die je kan toepassen aan je code en je media queries
+
+## 3-10-2025
+
+- Wat heb je geleerd van de code van iemand anders? Benoem drie geleerde lessen die je meeneemt in je eigen project
+
+Ik heb geleerd om minder kolommen en rows te gaan gebruiken met Grid
+
+- Wat vond je van de feedback die je hebt ontvangen? Met welke feedback ga je maandag verder?
+
+De feedback die ik heb ontvangen over mijn mobile versie ga ik maandag verder aan werken.
+
+- Vraag een tip aan je mentor waar je je de komende periode in kan verdiepen.
+
+Volgende keer beter kijken naar mobile verse met de header.
