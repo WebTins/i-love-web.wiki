@@ -155,6 +155,10 @@ Ik heb geleerd om minder kolommen en rows te gaan gebruiken met Grid
 
 De feedback die ik heb ontvangen over mijn mobile versie ga ik maandag verder aan werken.
 
+- Je hebt zelf ook feedback gegeven. Had een ander hier wat aan?
+
+Ik denk dat de ander er wel wat aan heeft omdat de feedback die ik heb gegeven, erg belangrijk is en een dingetje is dat echt in de website moet
+
 - Vraag een tip aan je mentor waar je je de komende periode in kan verdiepen.
 
 Volgende keer beter kijken naar mobile verse met de header.
