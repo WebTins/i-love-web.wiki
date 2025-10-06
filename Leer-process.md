@@ -162,3 +162,23 @@ Ik denk dat de ander er wel wat aan heeft omdat de feedback die ik heb gegeven, 
 - Vraag een tip aan je mentor waar je je de komende periode in kan verdiepen.
 
 Volgende keer beter kijken naar mobile verse met de header.
+
+## 6-10-2025
+
+- 3 code conventies
+
+Ademruimte
+Volgorde
+Nesting
+
+https://www.w3schools.com/html/html5_syntax.asp
+https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Code_style_guide/HTML
+https://developer.mozilla.org/en-US/docs/Web/CSS/Nesting_selector
+
+- Schrijf 2 ideeën op waarmee je de leesbaarheid van je HTML en CSS zou kunnen verbeteren.
+
+Meer ademruimte geven en de volgorde van css selectors goed zetten.
+
+- Beschrijf wat refactoren van je code inhoudt en wat dat te maken heeft met code conventies.
+
+Refactoren is het structeren van je code voor leesbaarheid en om het goed te kunnen onderhouden
