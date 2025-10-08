@@ -182,3 +182,15 @@ Meer ademruimte geven en de volgorde van css selectors goed zetten.
 - Beschrijf wat refactoren van je code inhoudt en wat dat te maken heeft met code conventies.
 
 Refactoren is het structeren van je code voor leesbaarheid en om het goed te kunnen onderhouden
+
+## 8-10-2025
+
+- Wat vond je van de feedback die je hebt ontvangen van de mentor? Welke feedback ga je verwerken vóór de sprint review?
+
+Ik vond de feedback nuttig en fijn. Ik ga aan de responsiveness werken die ik nog voor elkaar moet krijgen.
+
+- Wat is jouw belangrijkste vraag voor de opdrachtgever die je wil stellen tijdens de sprint review?
+
+Wat vind je van de layout?
+Wat vind je van de kleuren die ik heb toegepast die van het huisstyle gids komen??
+Wat vind je van de artikelen die ik boven en naast elkaar heb staan?
