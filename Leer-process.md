@@ -192,5 +192,7 @@ Ik vond de feedback nuttig en fijn. Ik ga aan de responsiveness werken die ik no
 - Wat is jouw belangrijkste vraag voor de opdrachtgever die je wil stellen tijdens de sprint review?
 
 Wat vind je van de layout?
-Wat vind je van de kleuren die ik heb toegepast die van het huisstyle gids komen??
+
+Wat vind je van de kleuren die ik heb toegepast die van het huisstyle gids komen?
+
 Wat vind je van de artikelen die ik boven en naast elkaar heb staan?
