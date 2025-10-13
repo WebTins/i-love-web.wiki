@@ -196,3 +196,9 @@ Wat vind je van de layout?
 Wat vind je van de kleuren die ik heb toegepast die van het huisstyle gids komen?
 
 Wat vind je van de artikelen die ik boven en naast elkaar heb staan?
+
+## 13-10-2025
+
+- Schrijf op voor wie Toegankelijkheid belangrijk is.
+
+Toegankelijkheid is belangrijk 
