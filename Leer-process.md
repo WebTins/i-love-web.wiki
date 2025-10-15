@@ -201,4 +201,18 @@ Wat vind je van de artikelen die ik boven en naast elkaar heb staan?
 
 - Schrijf op voor wie Toegankelijkheid belangrijk is.
 
-Toegankelijkheid is belangrijk 
+Toegankelijkheid is belangrijk voor iedereen, maar vooral voor mensen met een beperking die minder kan dan wat een gemiddelde persoon kan. 
+
+- Schrijf op wat je voor woensdag nog moet doen voor de WCAG audit deeltaak.
+
+Ik moet nog mijn Passed audits documenteren en de handmatige tests uitvoeren
+
+- Beschrijf drie voorbeelden van "moeilijke" WCAG richtlijnen.
+
+Succescriterium 1.2.5 Audiodescriptie
+Succescriterium 1.2.6 Gebarentaal
+Succescriterium 2.3.3 Animatie uit interacties
+
+- Schrijf welke taak of issue je als eerste op gaat pakken voor de leertaak.
+
+Ik ga eerst de mobile versie oppakken 
