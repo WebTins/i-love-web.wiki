@@ -102,6 +102,11 @@ Ik heb geleerd om een briefing te maken
 In deze sprint wil ik leren hoe je filters kan implementeren
 In deze sprint wil ik leren hoe je een opdrachtgever tevreden kan maken
 
+## 24-9-2025
+
+- Schrijf en laat zien wat je hebt geleerd over schetsen. Welke 4 tips heb je gekregen?
+(was afwezig tijdens het ontwerp opdracht)
+
 ## 26-9-2025
 
 - Wat heb je geleerd van de code van iemand anders? Benoem drie geleerde lessen die je meeneemt in je eigen project
