@@ -213,6 +213,8 @@ Succescriterium 1.2.5 Audiodescriptie
 Succescriterium 1.2.6 Gebarentaal
 Succescriterium 2.3.3 Animatie uit interacties
 
+https://www.w3.org/Translations/WCAG22-nl/#operable
+
 - Schrijf welke taak of issue je als eerste op gaat pakken voor de leertaak.
 
 Ik ga eerst de mobile versie oppakken 
