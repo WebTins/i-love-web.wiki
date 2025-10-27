@@ -236,4 +236,4 @@ rgb(180, 189, 208) en rgb(255, 255, 255)
 
 - Aan welk WCAG level denk jij je te gaan houden?
 
-AA omdat ik denk dat AA het beste is om eerst mee te beginnen omdat het contrast niveau dat voor de meeste gebruikers toegankelijk is, erg belangrijk is.
+AA omdat ik denk dat AA het beste is om eerst mee te beginnen omdat het contrast niveau dat voor de meeste gebruikers toegankelijk is ook erg belangrijk is en dat je dan daarna AAA gaat doen voor de mensen die een beperking hebben
