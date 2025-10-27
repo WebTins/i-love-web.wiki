@@ -223,3 +223,17 @@ https://www.w3.org/Translations/WCAG22-nl/#operable
 - Schrijf welke taak of issue je als eerste op gaat pakken voor de leertaak.
 
 Ik ga eerst de mobile versie oppakken 
+
+## 27-10-2025
+
+- Geef een voorbeeld van een kleurcombinatie met een goed contrast
+
+rgb(51, 52, 103) en rgb(255, 255, 255)
+
+- Welke kleurcombinatie werkt minder goed?
+
+rgb(180, 189, 208) en rgb(255, 255, 255)
+
+- Aan welk WCAG level denk jij je te gaan houden?
+
+AA omdat ik denk dat AA het beste is om eerst mee te beginnen omdat het contrast niveau dat voor de meeste gebruikers toegankelijk is, erg belangrijk is.
