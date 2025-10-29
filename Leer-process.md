@@ -237,3 +237,20 @@ rgb(180, 189, 208) en rgb(255, 255, 255)
 - Aan welk WCAG level denk jij je te gaan houden?
 
 AA omdat ik denk dat AA het beste is om eerst mee te beginnen omdat het contrast niveau dat voor de meeste gebruikers toegankelijk is ook erg belangrijk is en dat je dan daarna AAA gaat doen voor de mensen die een beperking hebben
+
+## 29-10-2025
+
+- Schrijf 1 ding dat je anders aan gaat pakken tijdens de komende Sprint Review.
+
+Ik ga meer doorvragen tijdens de sprint review, zodat ik een duidelijkere feedback terug krijg.
+
+- Beschrijf 2 verbeteringen die je in je Read me hebt gemaakt sinds vorige keer.
+
+Ik heb een achtergrond kleur gebruikt voor mijn header en boxes omdat ik dat als tip heb gekregen van de eerste sprint review.
+Ik heb de logo veranderd van mijn website zodat het overeenkomt met de kleurcontrast.
+
+- Beschrijf 3 dingen waar je feedback op wil van de opdrachtgever tijdens de Sprint Review
+
+Ik wil graag feedback op de illustraties die ik heb gebruikt
+Ik wil graag feedback krijgen voor de indeling van mijn website
+Ik wil graag feedback krijgen voor de kleuren die ik heb gebruikt
