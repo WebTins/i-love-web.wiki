@@ -254,3 +254,24 @@ Ik heb de logo veranderd van mijn website zodat het overeenkomt met de kleurcont
 Ik wil graag feedback op de illustraties die ik heb gebruikt
 Ik wil graag feedback krijgen voor de indeling van mijn website
 Ik wil graag feedback krijgen voor de kleuren die ik heb gebruikt
+
+## 10-11-2025
+
+- Schrijf 3 dingen op die je vandaag heb geleerd
+
+Vandaag heb ik geleerd over huisstijlen bij grote bedrijven hoe ze dat gebruiken en waarvoor.
+
+https://studiodumbar.com/work/transavia
+
+https://zeroheight.com/726f8c765/p/85c5a1-colors/b/02439b
+
+Vandaag heb ik geleerd om een Interface inventory te maken met mijn groepje.
+
+https://www.figma.com/design/jD0jghQdYpae2NvbLbXIVP/Untitled?node-id=0-1&t=WG7DLCyGf9bax2rG-1
+
+<img width="1155" height="898" alt="image" src="https://github.com/user-attachments/assets/8ed216ec-2b11-47dd-9352-7f30e2437a3f" />
+
+Ik heb ook geleerd om styleguide samen te stellen met mijn groepje 
+
+<img width="1173" height="761" alt="image" src="https://github.com/user-attachments/assets/94b33f56-5b31-45c2-a2a8-185beb74eb87" />
+
