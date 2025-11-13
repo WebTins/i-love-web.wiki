@@ -280,11 +280,22 @@ Ik heb ook geleerd om styleguide samen te stellen met mijn groepje
 - Schrijf 3 dingen op die je vandaag hebt geleerd over CSS
 
 Ik heb geleerd hoe andere websites de naamgeving hebben toegepast voor de classes en custom properties.
+
+https://developer.mozilla.org/en-US/docs/Glossary/Camel_case
+https://developer.mozilla.org/en-US/docs/Glossary/Snake_case
+https://developer.mozilla.org/en-US/docs/Glossary/Kebab_case
+
 Ik heb geleerd hoe je een stylesheet kan linken en gebruiken op andere bestanden zonder dat je een css bestand hoeft aan te maken.
 Ook heb ik geleerd over specificity 
+
+https://css-tricks.com/specifics-on-css-specificity/
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Handling_conflicts
 
 <img width="1051" height="664" alt="image" src="https://github.com/user-attachments/assets/d680b7ec-0271-4583-b0c6-0e0e979f4a8e" />
 
 - Schrijf op in welke Nieuwe CSS feature jij je de komende tijd wil gaan verdiepen.
 
 Ik wil komende tijd meer in custom properties en font face gaan verdiepen zodat ik het ook meer in mijn eigen code kan toepassen.
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face
