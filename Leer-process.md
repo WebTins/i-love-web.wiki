@@ -285,3 +285,6 @@ Ook heb ik geleerd over specificity
 
 <img width="1051" height="664" alt="image" src="https://github.com/user-attachments/assets/d680b7ec-0271-4583-b0c6-0e0e979f4a8e" />
 
+- Schrijf op in welke Nieuwe CSS feature jij je de komende tijd wil gaan verdiepen.
+
+Ik wil komende tijd meer in custom properties en font face gaan verdiepen zodat ik het ook meer in mijn eigen code kan toepassen.
