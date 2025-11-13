@@ -275,3 +275,13 @@ Ik heb ook geleerd om styleguide samen te stellen met mijn groepje
 
 <img width="1173" height="761" alt="image" src="https://github.com/user-attachments/assets/94b33f56-5b31-45c2-a2a8-185beb74eb87" />
 
+## 12-11-2025
+
+- Schrijf 3 dingen op die je vandaag hebt geleerd over CSS
+
+Ik heb geleerd hoe andere websites de naamgeving hebben toegepast voor de classes en custom properties.
+Ik heb geleerd hoe je een stylesheet kan linken en gebruiken op andere bestanden zonder dat je een css bestand hoeft aan te maken.
+Ook heb ik geleerd over specificity 
+
+<img width="1051" height="664" alt="image" src="https://github.com/user-attachments/assets/d680b7ec-0271-4583-b0c6-0e0e979f4a8e" />
+
