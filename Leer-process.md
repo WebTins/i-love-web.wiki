@@ -299,3 +299,13 @@ Ik wil komende tijd meer in custom properties en font face gaan verdiepen zodat 
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face
+
+## 14-11-2025
+
+- Welke feedback heb je gegeven aan een ander team?
+
+Ik heb feedback gegeven over: Gebruik van custom properties, Volledigheid van de stylesheet, Consistente naamgeving/Naamgeving en begrijpelijkheid en Indeling van de stylesheet
+
+- Wat heb je gezien bij een ander team wat in de gezamenlijke styleguide opgenomen gaat worden?
+
+Ik heb gezien hoe een ander team custom properties heeft gebruikt voor de fonts die ook opgenomen worden
