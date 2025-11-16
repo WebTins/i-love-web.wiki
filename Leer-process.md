@@ -308,4 +308,8 @@ Ik heb feedback gegeven over: Gebruik van custom properties, Volledigheid van de
 
 - Wat heb je gezien bij een ander team wat in de gezamenlijke styleguide opgenomen gaat worden?
 
-Ik heb gezien hoe een ander team custom properties heeft gebruikt voor de fonts die ook opgenomen worden
+Ik heb gezien hoe een ander team custom properties heeft gebruikt voor de fonts die ook opgenomen worden, omdat het erg handig om custom properties te gaan gebruiken voor headers en andere line heights etc.
+
+- Je hebt als het goed is issues assigned gekregen, waneer ga je deze issues verwerken?
+
+In het weekend ga ik ze verwerken!
