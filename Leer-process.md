@@ -313,3 +313,24 @@ Ik heb gezien hoe een ander team custom properties heeft gebruikt voor de fonts 
 - Je hebt als het goed is issues assigned gekregen, waneer ga je deze issues verwerken?
 
 In het weekend ga ik ze verwerken!
+
+## 17-11-2025
+
+- Deze begrippen zijn langsgekomen, ken je ze nu? Leg ze uit:
+
+- Basisregels voor goed leesbare teksten
+> font-size: 16px; , regellengte 10-12 woorden en niet langer dan 40em, regelafstand 1.4
+
+- Font stack
+> Font family waar je meerdere fonts in 1 regel zet die andere fonts komen te vervangen als een browser het niet toont.
+
+- @font-face
+> Met font-face kan je gedownloade/normale fonts inladen en hergebruiken met een class.
+
+- Hyphens
+> Streepje tussen het woord die doorgaat naar de volgende regel.
+
+- Absolute length units, font-relative units, viewport relative units.
+> Verschillende units die je kan gebruiken voor je font.
+
+- Hoe ga je het onderdeel over "Hoe lezen we?" toepassen op je opdracht? Lees dit even terug en maak zo nodig issues.
