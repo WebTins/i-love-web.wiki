@@ -130,3 +130,38 @@ Design Tokens > Foundations >>>> website > Apps > email > in stores'
 - Accessibility: Components from the deisgn systems are engineerd with accessibility in mind. So its not an afterthought but neccisity
 
 - Onboarding and training
+
+## We support the following frameworks
+
+- React
+- Swelt
+- Vue
+
+## NPM Package
+
+vitamin-play-web
+
+@vtmn-play/assets "0.10.6"
+@vtmn-play/icons "0.11.6"
+@vtmn-play/react "0.33.1"
+
+## Front-end library
+
+- Foundations
+> Colors, Assets(logo's), Icons, Typografie
+
+## Make sure your components are
+
+- Composable
+
+- Flexible
+
+- Accesible
+
+- Themed
+
+- Well documented
+
+- Consistent
+
+- Stable and predictable
