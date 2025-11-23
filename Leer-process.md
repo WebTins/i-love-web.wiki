@@ -334,3 +334,13 @@ In het weekend ga ik ze verwerken!
 > Verschillende units die je kan gebruiken voor je font.
 
 - Hoe ga je het onderdeel over "Hoe lezen we?" toepassen op je opdracht? Lees dit even terug en maak zo nodig issues.
+
+## 19-11-2025
+
+- Waarom heeft elke input een label nodig?
+> De reden dat elke input een label nodig heeft is zodat het toegankelijk is en zodat mensen met een screenreader kunnen weten wat er voorgelezen wordt.
+
+- Wat doe je met attributen: Autocomplete, Inputmode en enterkeyhint?
+> Met autocomplete kan de browser een gebruiker automatisch een invoerveld invullen die verwacht wordt.
+> Met inputmode geeft de browser aan wat voor invoertype je krijgt op je toestenbord zoals: numeric, decimal, tel, search, url en email.
+> Met enterkeyhint geeft de browser aan waar de "Enter" knop voor staat en wat het doet. De waarden die een enterkeyhint kan hebben zijn: enter, done, go, next, previous, search en send.
