@@ -342,5 +342,26 @@ In het weekend ga ik ze verwerken!
 
 - Wat doe je met attributen: Autocomplete, Inputmode en enterkeyhint?
 > Met autocomplete kan de browser een gebruiker automatisch een invoerveld invullen die verwacht wordt.
+
 > Met inputmode geeft de browser aan wat voor invoertype je krijgt op je toestenbord zoals: numeric, decimal, tel, search, url en email.
+
 > Met enterkeyhint geeft de browser aan waar de "Enter" knop voor staat en wat het doet. De waarden die een enterkeyhint kan hebben zijn: enter, done, go, next, previous, search en send.
+
+## 21-11-2025
+
+- Maak je genoeg gebruik van de gezamenlijke stylesheet?
+> Ja ik maak tot nu toe genoeg gebruik van de stylesheet alleen moet ik wel opletten dat ik niet andere custom properties vergeet
+
+- Benoem twee voorbeelden hoe je gebruik maakt van de cascade
+> 
+
+- Schrijf drie custom properties op die je gebruikt in je eigen repo vanuit de gezamenlijke stylesheet.
+> --torenOranje (voor de buttons)
+
+> --paarsBlauw (voor kleur van de tekst)
+
+> --luchtBlauw (voor de home en algemene pagina)
+
+- Heb je door de code/design review verbeterpunten gevonden voor de gezamenlijke stylesheet? Welke issues zijn er op de gezamenlijke repo ingeschoten (op basis van jouw werk?
+> Ik heb veel verbeter punten gevonden waar ik de volgende keer veel op moet gaan letten. (https://github.com/WebTins/look-and-feel-styleguide/issues/11)
+
