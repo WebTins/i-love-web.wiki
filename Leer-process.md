@@ -365,3 +365,13 @@ In het weekend ga ik ze verwerken!
 - Heb je door de code/design review verbeterpunten gevonden voor de gezamenlijke stylesheet? Welke issues zijn er op de gezamenlijke repo ingeschoten (op basis van jouw werk?
 > Ik heb veel verbeter punten gevonden waar ik de volgende keer veel op moet gaan letten. (https://github.com/WebTins/look-and-feel-styleguide/issues/11)
 
+## 24-11-2025
+
+- Bewaar de verschillende bronnen uit de workshop in je Learning Journal, noteer per bron waar het over gaat en link naar de voorbeelden die je hebt gemaakt of gaat maken.
+> https://lawsofux.com/ (Gaat over de Laws of UX), https://www.nngroup.com/articles/gestalt-similarity/ (Artikel over gestalt similarity), https://www.chrbutler.com/gestalt-principles-of-design-similarity/ (Principes van similarity)
+
+- Noem 2 dingen die je nog wilt leren
+> Ik wil nog leren om de meeste gestalt principes toe te kunnen passen en ik wil ook nog meer creativiteit aantonen.
+
+- Geef 1 iemand een compliment
+> Ik heb mezelf een compliment gegeven
