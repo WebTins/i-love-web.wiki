@@ -442,7 +442,7 @@ In het weekend ga ik ze verwerken!
 * Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
 > I got this🍗(3pnt)
 
-> 
+> https://github.com/WebTins/all-human-accessible-website/blob/main/README.md
 
 ---
 
