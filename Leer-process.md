@@ -381,17 +381,27 @@ In het weekend ga ik ze verwerken!
 * Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.
 > I got this🍗(3pnt)
 
+> https://github.com/WebTins/look-and-feel-corporate-identity/issues/25
+
 * Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
 > Ik begrijp die, maar ik kan het nog niet (helemaal) zelfstandig toepassen🤓(2pnt)
 
 * Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
 > I got this🍗(3pnt)
 
+> https://www.figma.com/design/GRdLpkhxYTfgDDJRlVFulP/Untitled?node-id=0-1&t=THKtybSvdglNmZHY-1
+
 * Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
 > Ik begrijp die, maar ik kan het nog niet (helemaal) zelfstandig toepassen🤓(2pnt)
 
+> https://webtins.github.io/layout-in-css/
+
+> https://github.com/WebTins/layout-in-css/issues
+
 * Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
 > I got this🍗(3pnt)
+
+> https://github.com/WebTins/wcag-audit/wiki/WCAG-Audit
 
 * Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
 > Ik begrijp die, maar ik kan het nog niet (helemaal) zelfstandig toepassen🤓(2pnt)
@@ -399,14 +409,24 @@ In het weekend ga ik ze verwerken!
 * Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
 > I got this🍗(3pnt)
 
+> https://github.com/WebTins/look-and-feel-corporate-identity/commit/b0938d60778c20f512ec51beaba1629ce1d18c29#diff-f757ea077c2c6c652045a7b9e9fd9998ca60d7c87d9a1f8a1e91f513193bc60b
+
 * Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
 > I got this🍗(3pnt)
+
+> https://github.com/WebTins/look-and-feel-styleguide/blob/f18ed6d9854738b82f110dbad620f1fe42ef960a/styleguide-buurtcampuskrant.css#L142
+
+> https://github.com/WebTins/look-and-feel-styleguide/blob/f18ed6d9854738b82f110dbad620f1fe42ef960a/styleguide-buurtcampuskrant.css#L38-L51
 
 * Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.
 > I got this🍗(3pnt)
 
+> https://github.com/WebTins/look-and-feel-corporate-identity/issues/21 
+
 * Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
 > I got this🍗(3pnt)
+
+> 
 
 * Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders.
 > Ik begrijp die, maar ik kan het nog niet (helemaal) zelfstandig toepassen🤓(2pnt)
