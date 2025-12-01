@@ -493,3 +493,16 @@ In het weekend ga ik ze verwerken!
 
 * Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.
 > Ik ben hier nog niet aan toe gekomen🫣(0pnt)
+
+## 01-12-2025
+
+* Bedenk drie leervragen op basis van de stof van vandaag (waar wil je de komende tijd aan werken?)
+> Welke interactie elementen komen het vaakst voor?
+
+> Hoe schrijf je duidelijke user stories
+
+> Hoe maak je goede wireflows
+
+* Welke JavaScript begrippen uit de Vragenlijst van de Retrospect ken je nog niet, en ga je via de JS Fundementals deeltaak oefenen?
+
+> querySelector, addEventListener, loops en classList micro-interacties ken ik allemaal nog niet heel erg goed. Ik het wel eerder mee geoefend tijdens de CSS challende van Sanne maar zelf begrijp ik het nog niet helemaal zelf uit mijn hoofd
