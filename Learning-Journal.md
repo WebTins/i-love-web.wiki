@@ -506,3 +506,13 @@ In het weekend ga ik ze verwerken!
 * Welke JavaScript begrippen uit de Vragenlijst van de Retrospect ken je nog niet, en ga je via de JS Fundementals deeltaak oefenen?
 
 > querySelector, addEventListener, loops en classList micro-interacties ken ik allemaal nog niet heel erg goed. Ik het wel eerder mee geoefend tijdens de CSS challende van Sanne maar zelf begrijp ik het nog niet helemaal zelf uit mijn hoofd
+
+## 03-12-2025
+
+* De workshop van vandaag bestond uit 3 opdrachten: de Console, het 3 stappenplan, en van Comments naar Code. Schrijf hoe ver je bent gekomen met de 3e opdracht en wat moet je daar nog voor doen?
+
+> Ik heb de popup van de filter afgekregen alleen moet ik het nog goed positioneren en het werkend maken met ID's om het te kunnen laten sorteren.
+
+* Schrijf welke lesje aan het doen bent van de JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?
+
+> Ik ben op dit moment nu bij Hoofdstuk 4 Basic Functions II waar ik heb geleerd om kleine functies te maken.
