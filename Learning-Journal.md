@@ -516,3 +516,13 @@ In het weekend ga ik ze verwerken!
 * Schrijf welke lesje aan het doen bent van de JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?
 
 > Ik ben op dit moment nu bij Hoofdstuk 4 Basic Functions II waar ik heb geleerd om kleine functies te maken.
+
+## 08-12-2025
+
+* Hoeveel van de experimenten heb je al gemaakt? Plan in je project board wanneer je de andere experimenten gaat maken.
+
+> Ik heb tot nu toe 7 gemaakt en ik ga deze week alle UI events maken.
+
+## 10-12-2025
+
+> 
