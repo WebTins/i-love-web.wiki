@@ -30,3 +30,31 @@ Functies die niet alleen mensen met een beperking helpen maar ook mensen zonder.
 **WCAG is technologie agnostisch**
 
 Daarom ook toe te passen op apps, documenten, games, informatiezuilen etc etc
+
+### Meest afgekeurd SC (Success Criterion)
+
+1.3.1 en 4.1.2
+
+---
+- 1.2.3.
+
+1 Principe
+
+Percievable -> Output
+
+Operable -> Input
+
+Understandable -> Output moet ook begrepen worden
+
+Robust -> Compatible met hulpsoftware
+
+### 1.3.1 in mensentaal
+
+Alles wat je met vormgeving duidelijk maakt moet je ook in de code of in tekst duidelijk maken
+
+2 Richtlijn
+
+3 Successcriteria
+
+### 4.1.2 in mensentaal
+
