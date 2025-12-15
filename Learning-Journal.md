@@ -526,3 +526,17 @@ In het weekend ga ik ze verwerken!
 ## 10-12-2025
 
 > 
+
+## 15-12-2025
+
+* Stel jezelf 3 studievragen over navigeren en label.
+
+> Wat zijn straatnaambordjes?
+
+> Wat is bewegwijzering?
+
+> Hoe ontwerp je goede labels?
+
+* Wat heb je geleerd van de Opdracht user test bespreken?
+
+> Ik heb geleerd dat het beter is om een filter pop-up onderaan de filterknop te zetten
