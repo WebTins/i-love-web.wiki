@@ -535,21 +535,29 @@ https://github.com/user-attachments/assets/28cfc56c-9601-4c6c-ba99-19ff991d4b46
 
 * Wat ga je voor vrijdag nog toevoegen aan je interactie voor je opdrachtgever? Wat wil je vrijdag gaan testen?
 
-- Ik ga mijn filter knop pop up toevoegen voor mijn opdrachtgever en het laten testen.
+> Ik ga mijn filter knop pop up toevoegen voor mijn opdrachtgever en het laten testen.
 
 * Wat is je favoriete browser, en waarom? Welke ga je na vandaag vaker proberen?
 
-- Mijn favoriete browser blijft Google Chrome omdat Chrome vaak alle nieuwe eerder features ondersteunt. En ik gebruik het al sinds ik al klein was, het is voor mij een makkelijke browser.
+> Mijn favoriete browser blijft Google Chrome omdat Chrome vaak alle nieuwe eerder features ondersteunt. En ik gebruik het al sinds ik al klein was, het is voor mij een makkelijke browser.
 
 * En een doordenker: waarom denk je dat het goed is voor eindegebruikers dat er meerdere browsers bestaan ?
 
-- Het is goed dat er meerder browsers zijn omdat sommige browsers andere privacy en veiligheid bescherming hebben die strenger zijn dan anderen. Ook vallen sommige browsers zwaar aan voor sommige devices waardoor je het niet goed kan gebruiken.
+> Het is goed dat er meerder browsers zijn omdat sommige browsers andere privacy en veiligheid bescherming hebben die strenger zijn dan anderen. Ook vallen sommige browsers zwaar aan voor sommige devices waardoor je het niet goed kan gebruiken.
 
 ## 12-12-2025
 
 * Hoe ging het testen met een testpersoon? Is het gelukt om diegene hardop te laten praten, de testpersoon niet te beïnvloeden en geen vragen tussendoor te beantwoorden?
 
-- 
+> Het testen is goed gegaan, ik heb de persoon hardop kunnen laten praten en zelf door de website heen te gaan navigeren naar mijn interactie. Ik heb geen vragen gekregen en de persoon ook niet beïnvloed. 
+
+* Wat ging goed bij de user test en wat zou je de volgende keer beter doen?
+
+> De user test ging heel goed omdat de testpersoon snel mijn interactie kan vinden zonder dat ik invloed had.
+
+* Hoe ging de tweede user test? Zijn daar nog verbeterpunten uitgekomen die je volgende week gaat oppakken?
+
+> De tweede user test is ook goed gegaan, ik heb als verbeterpunt gekregen dat de filter pop-up onderaan de knop kan in plaats van naast de knop. De verbeterpunt heb ik ook gelijk opgepakt en verwerkt in mijn [issue](https://github.com/WebTins/fix-the-flow-interactive-website/issues/29).
 
 ## 15-12-2025
 
