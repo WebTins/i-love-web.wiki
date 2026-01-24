@@ -525,7 +525,31 @@ In het weekend ga ik ze verwerken!
 
 ## 10-12-2025
 
-> 
+* Link naar je repository, beschrijf **hoeveel** van de 11 uitdagingen je aan bent gegaan, **wat goed ging** en **waar je moeite mee had**, en **wat je merkte** naarmate je meer interacties uitwerkte.
+
+> Ik heb alle [11 interacties](https://webtins.github.io/ui-events/) gemaakt en de eerste 8 interacties gingen goed en ik had daar niet veel moeite mee. Waar ik wel moeite mee had waren de laatste 3 interacties: "Interface", "Events", "Interaction" en de laatste was het meest moeilijke interactie die ik heb gemaakt waarbij ik Amber (2e jaar studente) mij heeft geholpen om het te maken. Ik heb gemerkt dat ik de 3 stappen plan wel kan alleen wanneer er moeilijke interacties zijn, kan ik het nog niet helemaal zelf.
+
+https://github.com/user-attachments/assets/28cfc56c-9601-4c6c-ba99-19ff991d4b46
+
+* Schrijf iets wat je hiervoor nog niet wist over HTML, over CSS, en over JS. Link naar bronnen van elk voorbeeld. *
+
+* Wat ga je voor vrijdag nog toevoegen aan je interactie voor je opdrachtgever? Wat wil je vrijdag gaan testen?
+
+- Ik ga mijn filter knop pop up toevoegen voor mijn opdrachtgever en het laten testen.
+
+* Wat is je favoriete browser, en waarom? Welke ga je na vandaag vaker proberen?
+
+- Mijn favoriete browser blijft Google Chrome omdat Chrome vaak alle nieuwe eerder features ondersteunt. En ik gebruik het al sinds ik al klein was, het is voor mij een makkelijke browser.
+
+* En een doordenker: waarom denk je dat het goed is voor eindegebruikers dat er meerdere browsers bestaan ?
+
+- Het is goed dat er meerder browsers zijn omdat sommige browsers andere privacy en veiligheid bescherming hebben die strenger zijn dan anderen. Ook vallen sommige browsers zwaar aan voor sommige devices waardoor je het niet goed kan gebruiken.
+
+## 12-12-2025
+
+* Hoe ging het testen met een testpersoon? Is het gelukt om diegene hardop te laten praten, de testpersoon niet te beïnvloeden en geen vragen tussendoor te beantwoorden?
+
+- 
 
 ## 15-12-2025
 
