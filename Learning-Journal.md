@@ -595,6 +595,21 @@ Bronnen: [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Proper
 
 Bronnen: [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/resize) en [CSS TRICKS](https://css-tricks.com/almanac/properties/r/resize/)
 
+* Beschrijf 1 animatie principe dat je gaat toevoegen aan je persoonlijke website. tijdens de assessment week.
+
+> Ik ga de "Timing" principe in mijn website verwerken
+
+## 19-01-2026
+
+* Met welke code conventies heb je nog moeite? Hoe komt dat?
+
+> Ik heb op dit moment niet heel erg veel moeite met code conventies, het is voor mij meer een beetje in de gaten houden en niet vergeten om ze toe te passen maar dat lukt mij de laatste tijd wel goed!
+
+* Hoeveel tijd zou je tijdens een sprint in moeten plannen voor alleen refactoren van code?
+
+> Ik zou minimaal 1 uur aan refactoren willen besteden.
+
+
 ## 23-01-2026
 
 * Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.
