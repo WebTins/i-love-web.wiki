@@ -613,11 +613,15 @@ Ik heb daarvoor een oplossing voor gevonden en toegepast voor mijn galerij. In d
 
 https://github.com/user-attachments/assets/86bb749e-edf6-4cfe-964b-1a0cad0b1b7e
 
+**[Link van mijn commit](https://github.com/WebTins/the-startup-responsive-interactive-website/commit/f5b47a1db387d9adfd9abbd970579fe96d0a79f9)**
+
 **BRONNEN:** 
 
 https://css-tricks.com/almanac/properties/s/scroll-snap-align/
 
 https://tailwindcss.com/docs/scroll-snap-align
+
+https://codepen.io/shooft/pen/azZBgBq
 
 ## 19-01-2026
 
