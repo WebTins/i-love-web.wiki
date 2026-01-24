@@ -599,6 +599,26 @@ Bronnen: [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Proper
 
 > Ik ga de "Timing" principe in mijn website verwerken
 
+## 16-01-2026 Foto galerij
+
+### `scroll-snap-align`
+
+Ik heb in deze sprint geleerd hoe je een foto galerij stijlt en dat heb ik gedaan met de property "scroll-snap-align".
+
+In deze video zie je hoe je door de foto galerij heen en weer kan scrollen, maar als je gaat scrollen en het los laat dan laat de browser de afbeelding glijden in plaats van het op 1 vaste plek automatisch centreren. 
+
+https://github.com/user-attachments/assets/388d92dc-8a1f-4d75-bf47-345994664237
+
+Ik heb daarvoor een oplossing voor gevonden en toegepast voor mijn galerij. In deze video zie je hoe ik de "scroll-snap-align" heb toegepast voor de images waardoor ze nu worden gecentreerd wanneer je de scroll los laat. De afbeelding wordt in het midden gecentreerd wanneer de afbeelding het meest dichtstbijzijnde in het midden staat.
+
+https://github.com/user-attachments/assets/86bb749e-edf6-4cfe-964b-1a0cad0b1b7e
+
+**BRONNEN:** 
+
+https://css-tricks.com/almanac/properties/s/scroll-snap-align/
+
+https://tailwindcss.com/docs/scroll-snap-align
+
 ## 19-01-2026
 
 * Met welke code conventies heb je nog moeite? Hoe komt dat?
@@ -608,7 +628,6 @@ Bronnen: [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Proper
 * Hoeveel tijd zou je tijdens een sprint in moeten plannen voor alleen refactoren van code?
 
 > Ik zou minimaal 1 uur aan refactoren willen besteden.
-
 
 ## 23-01-2026
 
