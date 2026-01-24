@@ -573,7 +573,29 @@ https://github.com/user-attachments/assets/28cfc56c-9601-4c6c-ba99-19ff991d4b46
 
 > Ik heb geleerd dat het beter is om een filter pop-up onderaan de filterknop te zetten
 
-## 23-1-2026
+## 05-01-2026
+
+* Wat zijn je goede voornemens voor dit jaar?
+
+> Mijn nieuwe voornemens zijn vooral veel meer uren maken, nieuwe technieken proberen en mijn kennis verhogen!
+
+## 14-01-2026
+
+* Beschrijf 3 nieuwe CSS properties die je nog niet kende. Schrijf een paar zinnen over de ze properties en link naar voorbeelden.
+
+> object-fit, met deze property kan je een image of een video grootte aanpassen in een container
+
+Bronnen: [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit) en [CSS TRICKS](https://csstricks.com/almanac/properties/o/object-fit/)
+
+> scroll-snap-align, met deze property kan je als een soort magneet gebruiken voor een box of image die de pagina forceert om te stoppen wanneer je gaat scrollen.
+
+Bronnen: [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-snap-align) en [CSS TRICKS](https://css-tricks.com/almanac/properties/s/scroll-snap-align/)
+
+> resize, met resize kan je bepalen of een element schaalbaar is vanaf welke richting
+
+Bronnen: [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/resize) en [CSS TRICKS](https://css-tricks.com/almanac/properties/r/resize/)
+
+## 23-01-2026
 
 * Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.
 > I got this🍗(3pnt)
