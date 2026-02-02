@@ -746,3 +746,27 @@ https://codepen.io/shooft/pen/azZBgBq
 
 * Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.
 > I got this🍗(3pnt)
+
+## 02-02-2026
+
+* Hoe link je bestanden vanuit je public map?
+> /style/style.css gebruiken in plaats van, /public/style/style.css
+
+
+* Wanneer moet je je server herstarten?
+> Wanneer je een commit hebt gepushed
+
+* Wat moet je doen om je server te herstarten
+> restart service
+
+* Heb je syntax highlighting voor liquid aan staan?
+> Ja
+
+* Hoe open je de terminal met je keyboard?
+> Met CTRL + `
+
+* Wat staat er in de node_modules map?
+> Daar staat alle libararies in
+
+* Welke liquid filters heb je al gebruikt?
+> {{ person.name }} https://liquidjs.com/tutorials/intro-to-liquid.html
