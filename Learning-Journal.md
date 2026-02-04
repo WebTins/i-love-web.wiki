@@ -770,3 +770,32 @@ https://codepen.io/shooft/pen/azZBgBq
 
 * Welke liquid filters heb je al gebruikt?
 > {{ person.name }} https://liquidjs.com/tutorials/intro-to-liquid.html
+
+## 04-02-2025
+
+* Hoe je liquid beschrijven?
+> Liquid is een taal in Javascript waar je filters gebruikt om bepaalde data op te halen vanuit JSON bestanden.
+
+* Wat kun je met liquid filters doen?
+> Met Liquid filters kan je data ophalen en te formatteren.
+
+* Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?
+> Nee, want liquid code wordt gebruikt om data op te halen. En de data die wordt opgehaald, wordt getoond in de HTML.
+
+* Waar wordt liquid code uitgevoerd?
+> Liquid wordt in de server uitgevoerd 
+
+* Waar wordt HTML uitgevoerd?
+> HTML wordt in Liquid uitgevoerd
+
+* Wat is een route?
+> Een route is de route naar een pagina waar je als response data kan ophalen.
+
+* Wat hebben routes met bestandsnamen te maken?
+> Met de bestandsnamen krijgt de route de HTML binnen.
+
+* Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt? Kon dat vorig semester ook?
+> Nee dat kan je niet zien in de browser en vorige semester wel.
+
+* Wat doe JSON.parsel()?
+> JSON parsel kan strings naar een object omzetten.
