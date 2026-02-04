@@ -801,9 +801,15 @@ https://codepen.io/shooft/pen/azZBgBq
 > JSON parsel kan strings naar een object omzetten.
 
 Bronnen:
+
 [Liquid](https://liquidjs.com/tutorials/intro-to-liquid.html)
+
 [Routes](https://expressjs.com/en/5x/api.html#app.get.method)
+
 [Liquid filters](https://liquidjs.com/filters/overview.html)
+
 [Date filter](https://liquidjs.com/filters/date.html)
+
 [JSON](https://liquidjs.com/filters/json.html)
+
 [Parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
