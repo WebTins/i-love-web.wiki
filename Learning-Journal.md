@@ -821,7 +821,7 @@ Bronnen:
 Sorteren op jongste student
 - https://fdnd.directus.app/items/person/?sort=-birthdate&filter[birthdate][_nnull]=true
 
-Sorteren op favoriete tag dat <body> is
+Sorteren op favoriete tag dat `<body>` is
 - https://fdnd.directus.app/items/person/?filter[fav_tag]=%3Cbody%3E
 
 Sorteren op favoriete kleur rood
