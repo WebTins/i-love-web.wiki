@@ -813,3 +813,31 @@ Bronnen:
 [JSON](https://liquidjs.com/filters/json.html)
 
 [Parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
+
+## 09-02-2026
+
+**Filters API:**
+
+Sorteren op jongste student
+- https://fdnd.directus.app/items/person/?sort=-birthdate&filter[birthdate][_nnull]=true
+
+Sorteren op favoriete tag dat <body> is
+- https://fdnd.directus.app/items/person/?filter[fav_tag]=%3Cbody%3E
+
+Sorteren op favoriete kleur rood
+- https://fdnd.directus.app/items/person/?filter[fav_color]=%23ff0000
+
+Sorteren op naam dat begint met de letter "k"
+- https://fdnd.directus.app/items/person/?filter[name][_starts_with]=K
+
+Sorteren op naam dat niet begint met de letter "k"
+- https://fdnd.directus.app/items/person/?filter[name][_nstarts_with]=K
+
+Bronnen:
+
+https://directus.io/docs/guides/connect/query-parameters#filter
+
+https://whois.fdnd.nl/admin
+
+
+
