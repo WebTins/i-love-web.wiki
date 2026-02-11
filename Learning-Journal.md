@@ -833,6 +833,10 @@ Sorteren op naam dat begint met de letter "k"
 Sorteren op naam dat niet begint met de letter "k"
 - https://fdnd.directus.app/items/person/?filter[name][_nstarts_with]=K
 
+Sorteren op id, naam en favoriete film en mag geen null zijn
+
+- https://fdnd.directus.app/items/person/?fields=id,name,fav_movie&&filter[fav_movie][_nnull]=true
+
 Bronnen:
 
 https://directus.io/docs/guides/connect/query-parameters#filter
