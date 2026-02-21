@@ -886,10 +886,20 @@ https://whois.fdnd.nl/admin
 > 3pnt, Ik heb er mee gewerkt en vond dit wel eenvoudig om te doen.[Liquid in mijn code](https://github.com/WebTins/connect-your-tribe-team-squad-page/blob/cb01644e42f8e7906a894383e38762c60ecdaa5c/views/index.liquid#L60-L81)
 
 13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
+> 3pnt, Ik weet hoe ik dit moet doen. [Views map met partials en data](https://github.com/WebTins/connect-your-tribe-team-squad-page/tree/main/views)
+
 14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
+> 2pnt, Ik heb ermee gewerkt alleen weet ik nog niet helemaal uit mijn hooft hoe ik de meeste filters kan toepassen. [Bron](https://directus.io/docs/guides/connect/filter-rules)
+
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
+> 1pnt, Dit weet ik nog niet helemaal goed.
+
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
+> 1pnt, Ik weet alleen hoe ik if else statements kan gebruiken.
+
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
+> 1pnt, Tot nu toe kan 
+
 18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
 19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
 20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
