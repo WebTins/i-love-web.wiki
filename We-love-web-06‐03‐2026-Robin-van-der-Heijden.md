@@ -10,3 +10,5 @@ NRC puzzel hub [Puzzle](https://www.nrc.nl/puzzels/)
 - Ervaring voelt veel smoother
 - Meer tijd om te lezen
 - Weet dat je kan sluiten
+
+Als alles aan de WCAG audit voldoet betekent niet gelijk dat het toegankelijk is
