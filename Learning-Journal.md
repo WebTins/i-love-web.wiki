@@ -927,10 +927,13 @@ https://whois.fdnd.nl/admin
 ## Workshop filter sorteer
 
 - 👉 Experiment 1: Ik wil alle studenten gesorteerd op name
- - https://fdnd.directus.app/items/person/?sort=name (de parameter sort zorgt ervoor dat je kan sorteren)
+ > https://fdnd.directus.app/items/person/?sort=name (de parameter sort zorgt ervoor dat je kan sorteren)
 
 - 👉 Experiment 2: Ik wil alle names van studenten die een name hebben die begint met de letter D
- - https://fdnd.directus.app/items/person/?sort=name&filter[name][_istarts_with]=d
+ > https://fdnd.directus.app/items/person/?sort=name&filter[name][_istarts_with]=d
 
 - 👉 Experiment 3: Ik wil alle names van studenten die een name hebben die begint met de letter D of K
- - https://fdnd.directus.app/items/person?sort=name&filter[_or][][name][_istarts_with]=d&filter[_or][1][name][_istarts_with]=k
+ > https://fdnd.directus.app/items/person?sort=name&filter[_or][][name][_istarts_with]=d&filter[_or][1][name][_istarts_with]=k
+
+- 👉 Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld
+ > 
