@@ -44,7 +44,7 @@
 > 3pnt, Ik weet hoe ik dit moet doen. [Views map met partials en data](https://github.com/WebTins/the-web-is-for-everyone-interactive-functionality/tree/main/views/partials)
 
 14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
-> 2pnt, Ik heb ermee gewerkt alleen weet ik nog niet helemaal uit mijn hooft hoe ik de meeste filters kan toepassen. [Bron](https://directus.io/docs/guides/connect/filter-rules)
+> 2pnt, Ik heb ermee gewerkt alleen weet ik nog niet helemaal uit mijn hoofd hoe ik de meeste filters kan toepassen. [Bron](https://directus.io/docs/guides/connect/filter-rules)
 
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
 > 1pnt, Dit weet ik nog niet helemaal goed.
