@@ -1,3 +1,5 @@
+## 51 punten
+
 1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken
 > 2 pnt, Ik begrijp het een beetje maar nog niet helemaal.
 
