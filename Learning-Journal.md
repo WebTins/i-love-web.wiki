@@ -843,6 +843,17 @@ https://directus.io/docs/guides/connect/query-parameters#filter
 
 https://whois.fdnd.nl/admin
 
+## 11-02-2026
+
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/002bf12a-fb64-423b-a047-0a8321560acf" />
+
+- Een query parameter is een stukje informatie dat in een URL zit achter een vraagteken '?'. En op die manier kan je bepaalde data ophalen.
+- Data dat herhaalbaar is en in een lijst zitten (array) waar veel data in zit kunnen vaak in een for loop zitten.
+- De liquid tags die ik tot nu toe ken zijn: `{% for value in value %}`, `{% enfor %}` en `{% else %}`.
+- Tot nu toe heb ik alleen sort gebruikt voor het sorteren van leeftijd.
+- URL design is het bedenken van de URL structuur en bij nette URLs is het meer visueel wat je ziet.
+- Lelijke urls zijn URLs waar allerlei tekens door elkaar heen zitten die niet leesbaar zijn, of URLs waar bepaalde dingen meerdere keren in staan zoals die van McDonalds. https://www.mcdonalds.com/nl/nl-nl.html
+
 ## 20-02-2026 Vragenlijst sprint 7
 
 1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken
