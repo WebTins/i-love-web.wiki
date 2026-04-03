@@ -862,6 +862,74 @@ https://whois.fdnd.nl/admin
 - Het is best spannend want mijn team was er de hele week niet dus het is nog even wennen om met hun te gaan werken.
 - Ik zou graag de filter en sorteer functies willen meenemen want dat vond ik erg moeilijk.
 
+## 16-02-2026
+
+<img width="350" height="280" alt="image" src="https://github.com/user-attachments/assets/04a0d84e-db34-4e99-b90c-53f40f7bf568" />
+
+In deze tekening heb ik gezegd dat de browser naar de server een GET request doet en de server die doet een GET request naar de database met de search params. De database verstuurd data terug in JSON en de server stuurt het in HTML door naar de browser.
+
+<img width="308" height="404" alt="image" src="https://github.com/user-attachments/assets/ef61fc0e-d97b-4558-b68c-d9c6959710c5" />
+
+---
+
+In deze GET request en response geef ik aan dat ik in FDND jaar 1, het squadID met de waarde "1I" ophaal die in het jaar 2526 zit.
+
+<img width="461" height="170" alt="image" src="https://github.com/user-attachments/assets/087f3cae-b5bf-4b4e-bfe4-e48ed8640ff5" />
+
+
+--
+
+In deze POST request en response geef ik aan dat ik een POST method wil uitvoeren waar ik de body meegeef als een string. En vervolgens geef ik de formuliervelden mee die verstuurd worden.
+
+<img width="507" height="287" alt="image" src="https://github.com/user-attachments/assets/dad72c95-9ade-4b3a-be37-2c2e50efb02a" />
+
+## 18-02-2026
+
+<img width="393" height="200" alt="image" src="https://github.com/user-attachments/assets/8dba3bc6-8acc-4fd3-9fbd-5871d49e61f2" />
+
+- Ik zou het elke week op een maandag doen om te kijken waar iedereen staat en of ze nog ergens tegenaan lopen.
+- Ik ga denk ik grotendeels presenteren omdat ik heel eerlijk gezegd het meeste werk heb gedaan.
+
+## 04-03-2026
+
+<img width="377" height="208" alt="image" src="https://github.com/user-attachments/assets/b91c5ae0-803d-40d7-abb7-189476fde394" />
+
+- Object = Waar data is in opgeslagen
+- Array = Lijst aan data
+- Key = Een eigen willekeurige waarde die nooit hetzelfde kan zijn
+- Value = Waarde
+- String = Text
+- Number = Cijfers
+- Booleon = True or False
+- Null = Geen waarde
+
+BRON: https://shopify.github.io/liquid/basics/types/
+
+## 09-03-2026
+
+<img width="370" height="206" alt="image" src="https://github.com/user-attachments/assets/d5e06e60-49af-4951-bb75-eda3bc19c308" />
+
+- Ik leg de grens wanneer de URLs veel te lang worden
+- Een goede 404 pagina moet een altijd de statuscode weergeven met een bericht.
+- Ik zou https://expressjs.com/ gebruiken om meer te kunnen leren over express.
+
+## 11-03-2026
+
+<img width="596" height="334" alt="image" src="https://github.com/user-attachments/assets/12b73944-1a03-4a73-aa65-197bb50c2d8d" />
+
+- Ik moet nog meer oefenen met query parameters 
+- Ik heb nog geen filters gebruikt en ik zal dat later moeten toepassen op de collectie pagina
+
+## 16-03-2026
+
+<img width="464" height="263" alt="image" src="https://github.com/user-attachments/assets/3580c1b9-b418-4aef-b03f-cc7e056893e5" />
+
+- Ik deed er ongeveer 30 minuten over
+- Ik had er een 1,5 uur erover gedaan
+- Ik heb er 2 weken aan gewerkt
+
+<img width="464" height="263" alt="image" src="https://github.com/user-attachments/assets/535da1c6-fe9e-43f6-9ad8-0839d0d252de" />
+
 
 ## 20-02-2026 Vragenlijst sprint 7
 
