@@ -890,47 +890,6 @@ In deze POST request en response geef ik aan dat ik een POST method wil uitvoere
 - Ik zou het elke week op een maandag doen om te kijken waar iedereen staat en of ze nog ergens tegenaan lopen.
 - Ik ga denk ik grotendeels presenteren omdat ik heel eerlijk gezegd het meeste werk heb gedaan.
 
-## 04-03-2026
-
-<img width="377" height="208" alt="image" src="https://github.com/user-attachments/assets/b91c5ae0-803d-40d7-abb7-189476fde394" />
-
-- Object = Waar data is in opgeslagen
-- Array = Lijst aan data
-- Key = Een eigen willekeurige waarde die nooit hetzelfde kan zijn
-- Value = Waarde
-- String = Text
-- Number = Cijfers
-- Booleon = True or False
-- Null = Geen waarde
-
-BRON: https://shopify.github.io/liquid/basics/types/
-
-## 09-03-2026
-
-<img width="370" height="206" alt="image" src="https://github.com/user-attachments/assets/d5e06e60-49af-4951-bb75-eda3bc19c308" />
-
-- Ik leg de grens wanneer de URLs veel te lang worden
-- Een goede 404 pagina moet een altijd de statuscode weergeven met een bericht.
-- Ik zou https://expressjs.com/ gebruiken om meer te kunnen leren over express.
-
-## 11-03-2026
-
-<img width="596" height="334" alt="image" src="https://github.com/user-attachments/assets/12b73944-1a03-4a73-aa65-197bb50c2d8d" />
-
-- Ik moet nog meer oefenen met query parameters 
-- Ik heb nog geen filters gebruikt en ik zal dat later moeten toepassen op de collectie pagina
-
-## 16-03-2026
-
-<img width="464" height="263" alt="image" src="https://github.com/user-attachments/assets/3580c1b9-b418-4aef-b03f-cc7e056893e5" />
-
-- Ik deed er ongeveer 30 minuten over
-- Ik had er een 1,5 uur erover gedaan
-- Ik heb er 2 weken aan gewerkt
-
-<img width="464" height="263" alt="image" src="https://github.com/user-attachments/assets/535da1c6-fe9e-43f6-9ad8-0839d0d252de" />
-
-
 ## 20-02-2026 Vragenlijst sprint 7
 
 1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken
@@ -1025,3 +984,59 @@ BRON: https://shopify.github.io/liquid/basics/types/
 
 - 👉 Experiment 4: Ik wil alle names en birthdates van studenten die een birthdate hebben ingevuld
  > 
+
+## 04-03-2026
+
+<img width="377" height="208" alt="image" src="https://github.com/user-attachments/assets/b91c5ae0-803d-40d7-abb7-189476fde394" />
+
+- Object = Waar data is in opgeslagen
+- Array = Lijst aan data
+- Key = Een eigen willekeurige waarde die nooit hetzelfde kan zijn
+- Value = Waarde
+- String = Text
+- Number = Cijfers
+- Booleon = True or False
+- Null = Geen waarde
+
+BRON: https://shopify.github.io/liquid/basics/types/
+
+## 09-03-2026
+
+<img width="370" height="206" alt="image" src="https://github.com/user-attachments/assets/d5e06e60-49af-4951-bb75-eda3bc19c308" />
+
+- Ik leg de grens wanneer de URLs veel te lang worden
+- Een goede 404 pagina moet een altijd de statuscode weergeven met een bericht.
+- Ik zou https://expressjs.com/ gebruiken om meer te kunnen leren over express.
+
+## 11-03-2026
+
+<img width="596" height="334" alt="image" src="https://github.com/user-attachments/assets/12b73944-1a03-4a73-aa65-197bb50c2d8d" />
+
+- Ik moet nog meer oefenen met query parameters 
+- Ik heb nog geen filters gebruikt en ik zal dat later moeten toepassen op de collectie pagina
+
+## 16-03-2026
+
+<img width="464" height="263" alt="image" src="https://github.com/user-attachments/assets/3580c1b9-b418-4aef-b03f-cc7e056893e5" />
+
+- Ik deed er ongeveer 30 minuten over
+- Ik had er een 1,5 uur erover gedaan
+- Ik heb er 2 weken aan gewerkt
+
+<img width="452" height="243" alt="image" src="https://github.com/user-attachments/assets/72cb9fc8-b873-49e6-a2a5-68aa32dddeb1" />
+
+## 23-03-2026
+
+<img width="363" height="218" alt="image" src="https://github.com/user-attachments/assets/3d71496b-6c60-4fca-bff3-131516b20b5b" />
+
+- Er is Cascade, @support, @media features en Feature detection maar ik heb zelf nog geen enhancement strategieën gebruikt.
+- Ik ga de FAQ bespreken en volgende week ga ik de Switch Control bespreken.
+- Op dit moment alleen Nesting maar dat is al in 3 maanden widely available
+
+## 30-03-2026
+
+<img width="314" height="242" alt="image" src="https://github.com/user-attachments/assets/90898168-4fd8-41fd-b2bd-ac4becb5a5ba" />
+
+Ik ga de `@media (prefers-reduced-motion: reduce)` gebruiken dat ervoor zorgt dat animaties worden uitgezet.
+
+Ik ga de Switch Control button bespreken woensdag.
