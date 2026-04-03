@@ -1040,3 +1040,11 @@ BRON: https://shopify.github.io/liquid/basics/types/
 Ik ga de `@media (prefers-reduced-motion: reduce)` gebruiken dat ervoor zorgt dat animaties worden uitgezet.
 
 Ik ga de Switch Control button bespreken woensdag.
+
+## 01-04-2026 @support leermoment
+
+Ik heb tijdens het bespreken van mijn switch control button geleerd dat je `@support` kan gebruiken voor `appearance` bij een input. Ik had begrepen dat als er een browser is die het niet support dat de de hele input kapot gaat en niet meer zichtbaar is. En als je `@support` gebruikt dan gaat de styling van de input weg maar je krijgt als vervanging de standaard input te zien die dan wel werkt.
+
+https://github.com/user-attachments/assets/08f3901a-2a3f-462c-9b6c-664d4ad04bb3
+
+
