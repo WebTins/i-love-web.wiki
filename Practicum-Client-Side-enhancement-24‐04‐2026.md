@@ -16,6 +16,8 @@
 
 - In JS bestanden altijd de variables bovenaan zetten en daarna code logic, function declarations
 
+- Ga zelf javascript maken
+
 1. Code Variables
 2. Code Logic
 3. Function Declarations
@@ -42,3 +44,18 @@ De parameter event
 
 Geef de formButton een loading class voor styling.
 Geef de formButton een textContent om de loading state te tonen.
+
+function Bottle (brand) {
+ this.brand = brand
+ this.drink = function (liquid) {
+  return liquid
+ }
+}
+
+const myDopper = new Bottle('dopper')
+
+Dit komt vaak voor in onze scripts.
+
+---
+
+URLSearchParams maak van het objet, een query string
