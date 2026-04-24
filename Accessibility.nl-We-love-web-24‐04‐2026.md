@@ -45,3 +45,5 @@ Toegankelijkheid in Curriculum (TIC)
 - Wet- en regelgeving en standaarden
 - Inclusief ontwerpen
 - WCAG - Audit
+- Digitale toegankelijkheid en de organisatie
+- Digitale Content
