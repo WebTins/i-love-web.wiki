@@ -59,3 +59,10 @@ Dit komt vaak voor in onze scripts.
 ---
 
 URLSearchParams maak van het objet, een query string
+
+
+
+### Bronnen
+
+https://developer.mozilla.org/en-US/docs/Web/API/DOMParser/DOMParser
+
