@@ -1,6 +1,6 @@
 # Accessibility
 
-Toegankelijkheid in Curriculum (TIC)
+**Toegankelijkheid in Curriculum (TIC)**
 
 - Toekomstige professionals
 - Bewustwording
