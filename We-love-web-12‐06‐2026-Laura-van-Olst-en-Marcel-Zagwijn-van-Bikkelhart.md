@@ -54,7 +54,5 @@
 
 <img width="512" height="316" alt="image" src="https://github.com/user-attachments/assets/3108968d-16b0-43c7-811c-a0cec29af1aa" />
 
-**Hoe werkt Synthetic user research?
-
 
 
