@@ -1,3 +1,5 @@
+56 punten
+
 1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 > 3pnt, Ik begrijp het alleen kan ik het zelf nog niet uit mijn hoofd het toepassen. Zelf heb ik het wel in [code](https://github.com/GijsNagtegaal/pleasurable-ui/blob/60c6a5d95799cd1cf0916f5172c02d77cdcc5edd/public/assets/scripts/script.js#L209-L259) staan
 
