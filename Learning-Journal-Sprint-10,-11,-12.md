@@ -66,8 +66,22 @@ In Sprint 12 heb ik de opdracht gekregen van [Hypersolid](https://www.hypersolid
 Ik zag namelijk dat elke Pokemon namen niet met een hoofdletters werden ingeladen, dus ik heb de liquid filter [capitalize](https://shopify.github.io/liquid/filters/capitalize/) gebruikt om elke Pokemon een hoofdletter te geven die wordt ingeladen. Dit hoeft dus zonder CSS wat ik echt geweldig vond want als ik het in CSS had gedaan, dan zou je geen hoofdletter zien als het niet deed.
 
 ```html
-
+<h1 style="view-transition-name: title-{{ pokemon.name }};">{{ pokemon.name | capitalize }}</h1>
 ```
 
-Waar ik ook tegenaan was gelopen was dat de PokemonID in `#0001` moest zijn maar ze werden zonder de eerste `000` ingeladen en alleen het ID nummer. Dus ik heb geleerd dat je [prepend](https://shopify.github.io/liquid/filters/prepend/) kan gebruiken. Want dat zorgt ervoor dat je een string voor de data kan zetten. Je geeft dus aan 
+Waar ik ook tegenaan was gelopen was dat de PokemonID in `#0001` moest zijn maar ze werden zonder de eerste `000` ingeladen en alleen het ID nummer. Dus ik heb geleerd dat je [prepend](https://shopify.github.io/liquid/filters/prepend/) kan gebruiken. Want dat zorgt ervoor dat je een string voor de data kan zetten. Je geeft dus aan dat er een string van `000` moet komen voor de data. Dat wordt er dus voor geplakt en dan moet je nog ervoor zorgen dat het altijd 4 cijfers zijn in het ID en dat het niet `#00010` wordt.
 
+Dat doe je dus met [slice](https://shopify.github.io/liquid/filters/slice/). Deze krijgt twee getallen mee: -4 (waar we beginnen) en 4 (hoeveel tekens we meenemen). Het begingetal is (-4), omdat dit getal negatief is begint Liquid vanaf het einde van de tekst naar links te tellen. 
+
+Bij het ID `00010` is het laatste cijfer (0) de -1, het cijfer daarvoor (1) is -2. Als je 4 stappen vanaf het einde terugtelt, kom je uit bij de tweede nul: 0[0010].
+
+```html
+<p class="pokemon-id">#{{ pokemon.id | prepend: "000" | slice: -4, 4 }}</p>
+```
+---
+
+### View transitions
+
+In Sprint 12 heb ik `@view-transition` gebruikt op mijn website. Met view transitions kan je mooie overgangen maken wanneer je naar een ander pagina navigeert. Je kan elementen meenemen die ook op een ander pagina staan en daarmee maak je het ook erg aantrekkelijk voor een gebruiker. Ik heb bij elk element die ook op een ander pagina staan een `view-transition-name` gegeven met inline CSS. 
+
+[Resultaat van view transitions](https://github.com/WebTins/proof-of-concept#view-transitions)
