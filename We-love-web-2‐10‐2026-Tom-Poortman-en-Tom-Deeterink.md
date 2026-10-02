@@ -21,3 +21,5 @@ Switch case i.p.v (if-else)
 case ''
  return
  
+
+"Een goed product bouw je niet alleen met code, maar vooral met een maatwerk samenwerking. Door de lijnen tussen klant, Support en DEvelopment zo kort mogelijk te houden, kunnen we snel schakelen, bugs meteen tackelen en een product neerzetten waar onze klanten elke dag gebruik van maken."
