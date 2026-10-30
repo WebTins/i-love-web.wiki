@@ -26,7 +26,7 @@ Grootte tekst, positie op scherm
 
 Bewegingen van elementen
 
-<img width="324" height="432" alt="image" src="https://github.com/user-attachments/assets/b32e894d-57d8-4954-ae0f-3c19f5249278" />
+<img width="323" height="431" alt="image" src="https://github.com/user-attachments/assets/2a439d33-7632-467d-b15a-2e41cee9f92c" />
 
 ## Dominance
 
