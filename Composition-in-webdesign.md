@@ -8,7 +8,7 @@ De gebruiker een goede flow door de website begeleiden
 
 Waar de ogen van de gebruiken naartoe gaan. Meestal beginnen ze linksboven en kijken ze naar grote tekst
 
-<img width="315" height="419" alt="image" src="https://github.com/user-attachments/assets/bd2eaf98-e845-4a4d-aa11-8183a8391f0c" />
+<img width="323" height="431" alt="image" src="https://github.com/user-attachments/assets/004218a7-562f-4da2-99bc-59d01e3e7a60" />
 
 ## Focal point
 
